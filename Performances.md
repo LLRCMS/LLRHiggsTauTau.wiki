@@ -39,7 +39,6 @@ Output file size: 13MB
 Issues:  
 * Most (80%) of muon have the wrong mass (139.57 instead of 104.7)
 * Several e have mass<0 (resolution?) 
-* Why do I run on all events, instead of only those selected by HLT? I would save a lot of time rejecting the bad trigger events (only 15% events pass trigger).
 * (Not a bug, but TBC: how much the size increases when including softLeptons as reco::Candidate?=>modify the code as well to create the branch when flag is true)
 * Should we use pat::MET.sumEt() and pat::MET::phi() or  pat::MET.corSumEt() and pat::MET::uncorrectedphi()?
 * dz for tau (see tauFiller): secondary vertex pointer is 0 even if the hasSecondaryVertex flag is true
