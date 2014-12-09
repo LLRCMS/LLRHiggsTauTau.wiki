@@ -1,7 +1,7 @@
 This is a description of the analyzer configuration:
 
 APPLYMUCORR=False (disabled while waiting for run2 corrections)  
-APPLYELECORR=True (ECAL regression, energy regression type =2, no combination, no calibration as in 2014 papers)  
+APPLYELECORR="Paper" (ECAL regression, energy regression type =2, no combination, no calibration as in 2014 papers, change to "None" to disable)  
 APPLYFSR=False If enabled, associates the highest pt gamma to the corresponding lepton (mu/e). No recomputation of ISO is performed  
 TAUDISCRIMINATOR="byIsolationMVA3oldDMwoLTraw"   
 MUCUT="(isGlobalMuon || (isTrackerMuon && numberOfMatches>0)) && pt>8"  
