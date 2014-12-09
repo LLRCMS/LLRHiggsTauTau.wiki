@@ -6,5 +6,4 @@ You can find [here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/Performances) 
 
 And [here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/OutputVariables) the description of all the output tree branches.
 
-FSR is in, right now implemented associating the highest pt gamma to the corresponding lepton (mu/e). No recomputation of ISO is performed
 
