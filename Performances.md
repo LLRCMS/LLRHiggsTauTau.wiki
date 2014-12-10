@@ -32,9 +32,10 @@ TimeReport             per event        per module-run      per module-visit
 
 
 MINIAOD file size: 1.2 GB  
-with all triggers (without reco::Candidates): 13MB
-Output file size (with all reco::Candidates leptons): 25MB  
-without reco::Candidates: 
+Output file size:
+with all triggers but without reco::Candidates: 13MB
+with only fired triggers and with all reco::Candidates leptons: 25MB  
+without reco::Candidates and without non-fired triggers: 2.8MB
 
 Trigger:
 22253 Pairs out of 49957 events (0.45 pairs/ev) with current selection (8.12.2014)  
