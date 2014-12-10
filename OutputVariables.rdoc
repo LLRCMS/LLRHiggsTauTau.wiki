@@ -1,4 +1,4 @@
-List of output tree branches from  [https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/plugins/HTauTauNtuplizer.cc](https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/plugins/HTauTauNtuplizer.cc):
+List of output tree branches from  (https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/plugins/HTauTauNtuplizer.cc):
 
  myTree->Branch("EventNumber",&_indexevents,"EventNumber/I");  
   myTree->Branch("RunNumber",&_runNumber,"RunNumber/I");  
@@ -29,7 +29,7 @@ List of output tree branches from  [https://github.com/LLRCMS/LLRHiggsTauTau/blo
 Description:
 * eventNumber: int. Event number  
 * runNumber: int. Run number  
-* triggerbit: int. Each bit corresponds to one of the available triggers, 1 if that trigger is fired in the event. The [OfflineProducerHelper](https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/interface/OfflineProducerHelper.h) can be used to translate the bit in the trigger path  
+* triggerbit: int. Each bit corresponds to one of the available triggers, 1 if that trigger is fired in the event. The [OfflineProducerHelper](https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/Utils/OfflineProducerHelper.h) can be used to translate the bit in the trigger path  
 * met: float. The pat::MET::sumEt() of the event. (NB, this is NOT pat::MET()::corSumEt())  
 * metphi: float. The pat::MET::phi()  of the event. (NB, this is NOT pat::MET()::uncorrectedPhy())  
 * mothers: vector<XYZTLorentzVector>. Vector with the p4() of the pairs. All the OS pairs.  
