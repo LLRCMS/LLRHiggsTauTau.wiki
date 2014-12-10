@@ -1,6 +1,6 @@
 Welcome to the LLRHiggsTauTau wiki!
 
-You can find [here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/Performances) a page with the algorithm performances 
+You can find [here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/Performances) a page with the algorithm performances and links to some output files for testing purposes
 
 [Here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/Selection) an explanation of the cut/configuration variables applied in [https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/test/analyzer.py](https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/test/analyzer.py)
 
