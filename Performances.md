@@ -1,4 +1,6 @@
-test over 50K events (one MINIAOD file):   [ROOTfile with reco::Leptons](http://gortona.web.cern.ch/gortona/HTauTau/Framework/HTauTauAnalysis.root)   
+test over 50K events (one MINIAOD file): 
+[old ROOTfile with all triggers](http://gortona.web.cern.ch/gortona/HTauTau/Framework/HTauTauAnalysis_allTriggers.root)
+[ROOTfile with reco::Leptons](http://gortona.web.cern.ch/gortona/HTauTau/Framework/HTauTauAnalysis.root)   
 [ROOTfile without reco::Leptons](http://gortona.web.cern.ch/gortona/HTauTau/Framework/HTauTauAnalysis_noReco.root)  
 
 TrigReport ---------- Modules in Path: p ------------  
@@ -30,13 +32,13 @@ TimeReport             per event        per module-run      per module-visit
 
 
 MINIAOD file size: 1.2 GB  
+with all triggers (without reco::Candidates): 13MB
 Output file size (with all reco::Candidates leptons): 25MB  
 without reco::Candidates: 
 
 Trigger:
 22253 Pairs out of 49957 events (0.45 pairs/ev) with current selection (8.12.2014)  
 9615 Pairs out of the 7587 events (1.3 pairs/ev) with good trigger   
-(Only events passing the trigger are available in the current files)
 
 Issues:  
 * Most (80%) of muon have the wrong mass (139.57 instead of 104.7)
