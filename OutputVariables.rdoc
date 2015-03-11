@@ -42,7 +42,7 @@ Description:
 * indexDau1: vector<int>. Reference to the lepton 1 in the pair. One entry for pair, it is the position of the lepton 1 in the _daughters_ vector.  
 * indexDau2: vector<int>. Reference to the lepton 2 in the pair. One entry for pair, it is the position of the lepton 2 in the _daughters_ vector.  
 * particleType: vector<int>. Particle flavour. 0 for muon, 1 for ele, 2 for tau. One entry for lepton.
-* discriminator: vector<float>. if electron is the BDT output, if tau the discriminator variable (0 for mu). One entry for lepton.  
+* discriminator: vector<float>. if electron is the BDT output, if tau the discriminator variable, if muon is a bit for the ID selection (0=loose, 1=soft 2=tight, bitwise). One entry for lepton.  
 * dxy: vector<float>. dxy of the lepton. One entry for lepton.  
 * dz: vector<float>. dz of the lepton. One entry for lepton. is 999 for tau (tbc why)    
 * decayMode: vector<int>. If tau, tau decay mode. 0 otherwise. One entry for lepton.  
