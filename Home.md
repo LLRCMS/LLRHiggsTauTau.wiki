@@ -6,5 +6,5 @@ You can find [here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/Performances) 
 
 [Here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/OutputVariables) the description of all the output tree branches.
 
-[Here]
+[Here](https://github.com/LLRCMS/LLRHiggsTauTau/wiki/Open-and-copy-output) the instructions about copying and opening the .root output saved on a storage element
 
