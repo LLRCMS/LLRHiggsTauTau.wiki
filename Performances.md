@@ -1,3 +1,5 @@
+**Output examples**: [ROOT flat Ntuples](https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/test/outputFiles/Ntuples_HH_Lambda20.root) and ["Enriched" miniAOD](https://github.com/LLRCMS/LLRHiggsTauTau/blob/master/NtupleProducer/test/outputFiles/Enriched_miniAOD_HH_Lambda20.root)
+
 NEW [STANDALONE HH_lambda20 signal file](http://gortona.web.cern.ch/gortona/HTauTau/Framework/output_HH.root)
 
 test over 50K events (one MINIAOD file):   
