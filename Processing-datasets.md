@@ -26,5 +26,6 @@ CRAB --> heavy computations (SVfit, many samples in parallel)
 3.  `datasets_Enriched.txt` : copy the previous list and define a block name between `=== <whatever> ===`
 4. `tools/makeAllFileLists.py` : define **PROCESS** and **tag** as before
 5. `cmsenv ; source /cvmfs/cms.cern.ch/crab3/crab.sh ; cd tools; python makeAllFileLists.py` :
-    will create the file list for each published sample under `inputFilesEMiniAOD\<tag\>`
+    will create the file list for each published sample under `inputFilesEMiniAOD\<tag\>`   
+    NOTE : this can take some time depending on how fast the CRAB server responds and might need some retries
 6. TO BE FINISHED
