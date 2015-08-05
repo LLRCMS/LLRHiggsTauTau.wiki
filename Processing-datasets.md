@@ -27,5 +27,6 @@ CRAB --> heavy computations (SVfit, many samples in parallel)
 4. `tools/makeAllFileLists.py` : define **PROCESS** and **tag** as before
 5. `cmsenv ; source /cvmfs/cms.cern.ch/crab3/crab.sh ; cd tools; python makeAllFileLists.py` :
     will create the file list for each published sample under `inputFilesEMiniAOD\<tag\>`   
-    NOTE : this can take some time depending on how fast the CRAB server responds and might need some retries
+    NOTE : this can take some time depending on how fast the CRAB server responds and might need some retries.
+    Se proprio non va, do this by hand from DAS interface.
 6. TO BE FINISHED
