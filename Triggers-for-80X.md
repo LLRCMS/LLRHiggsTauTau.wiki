@@ -27,13 +27,15 @@ https://cmsweb.cern.ch/confdb/#config=/cdaq/physics/Run2016/25ns10e33/v2.1.3/HLT
 
 ** SingleMu:
 [ ] HLT_IsoMu18_v3                  , PRESCALED
-[ ] HLT_IsoMu20_v4                  , PRESCALED only in column 0 (1.e34)
+[x] HLT_IsoMu20_v4                  , PRESCALED only in column 0 (1.e34)
 [x] HLT_IsoMu22_v3                  , unprescaled
 [x] HLT_IsoMu22_eta2p1_v2           , unprescaled
 [x] HLT_IsoMu24_v2                  , unprescaled
 [ ] HLT_IsoMu27_v4                  , unprescaled
 
 ** MuTau:
+[x] HLT_IsoMu17_eta2p1_LooseIsoPFTau20_v5                   , PRESCALED only in column 0 (1.e34)
+[x] HLT_IsoMu17_eta2p1_LooseIsoPFTau20_SingleL1_v5          , unprescaled
 [x] HLT_IsoMu19_eta2p1_LooseIsoPFTau20_v2                   , unprescaled 
 [x] HLT_IsoMu19_eta2p1_LooseIsoPFTau20_SingleL1_v2          , unprescaled [seeded by : singleTau]
 [ ] HLT_IsoMu19_eta2p1_MediumIsoPFTau32_Trk1_eta2p1_Reg_v2  , unprescaled
