@@ -20,7 +20,7 @@ python2 submitAllDatasetOnCrab_LLR.py;
 #+END_SRC
 
 + Visualize progression with [[https://monit-grafana.cern.ch/d/cmsTMGlobal/cms-tasks-monitoring-globalview?orgId=11&var-user=bfontana][Grafana]] (sign in below with CERN's credentials)
-+ Submission outputs store under ~root://eos.grif.fr//eos/grif/cms/llr/store/user/${USER}/HHNtuples_res/~ (access with =gfal-ls= tool)
++ For LLR, the submission outputs are stored under ~root://eos.grif.fr//eos/grif/cms/llr/store/user/${USER}/HHNtuples_res/~ (access with =gfal-ls= tool).
 /Note #1:/ Make sure the =isMC= flag is the same in ~NtupleProducer/test/submitAllDatasetOnCrab_LLR.py~ and ~NtupleProducer/test/analyzer_LLR.py~.
 /Note #2:/ Common CRAB commands: =crab submit= / =crab submit -d <folder>= / =crab status=
 
