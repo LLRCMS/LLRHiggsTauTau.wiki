@@ -1,9 +1,3 @@
-* Intro
-
-Samples can be processed on the local Tier3 or with CRAB.  
-Tier3 --> fast, light computations (SVfit turned off or EnrichedMiniAOD to ntuples)  
-CRAB --> heavy computations (SVfit, many samples in parallel)  
-
 *** Prepare Big Ntuples
 Clone [[https://github.com/LLRCMS/LLRHiggsTauTau/tree/106X_HH_UL][this repository]] in =lxplus= (using release ~CMSSW_10_6_29~). Look into branch =106X_HH_UL=, under the =LLRHiggsTauTau/NtupleProducer/test/= folder.
 **** Submission with crab
